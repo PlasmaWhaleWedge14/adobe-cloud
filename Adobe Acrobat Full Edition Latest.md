@@ -24,7 +24,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/x6VhgEycqU5nJx8u9">
+  <a href="https://share.google/w5nQof9qaKGHiC7Ib">
     <img src="https://img.shields.io/badge/Download%20Now-FF6D00?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF6D00" alt="Download" />
   </a>
 </div>
@@ -144,7 +144,7 @@ Open the app — it's already activated. Start editing PDFs immediately.
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/x6VhgEycqU5nJx8u9">
+  <a href="https://share.google/w5nQof9qaKGHiC7Ib">
     <img src="https://img.shields.io/badge/Get%20Started-FF6D00?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF6D00" alt="Download" />
   </a>
 </div>
@@ -247,7 +247,7 @@ Use the standard Windows uninstaller. No system files are permanently modified.
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/x6VhgEycqU5nJx8u9">
+  <a href="https://share.google/w5nQof9qaKGHiC7Ib">
     <img src="https://img.shields.io/badge/Try%20Now-FF6D00?style=for-the-badge&logo=github&labelColor=1A1A1A&color=FF6D00" alt="Download" />
   </a>
 </div>
